@@ -1,4 +1,4 @@
-======================================== Pharmacy Management System ==============================================
+=========== Pharmacy Management System ===========
 
 A complete backend system designed to manage pharmacy operations efficiently. This system handles products, sales, and users with role-based access control, ensuring secure and organized management of pharmacy resources.
 # Project Overview
